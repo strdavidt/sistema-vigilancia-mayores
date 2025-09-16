@@ -1,0 +1,11 @@
+env/
+core/__pycache__/
+core/yolov8s.pt
+detectron2/
+*.pyc
+*.log
+data/muestras/
+credenciales/
+pycocotools-2.0.1/
+tests/
+yolov8n.pt
